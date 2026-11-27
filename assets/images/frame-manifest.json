@@ -1,0 +1,242 @@
+{
+  "dir": "assets/images/frames/",
+  "canvas": 320,
+  "baseline": 16,
+  "characters": {
+    "wrestler": {
+      "base": true,
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "type": "loop",
+          "fps": 8,
+          "repeat": -1
+        },
+        "walk": {
+          "frames": 6,
+          "type": "loop",
+          "fps": 12,
+          "repeat": -1
+        },
+        "shove": {
+          "frames": 4,
+          "type": "once",
+          "fps": 14,
+          "next": "idle"
+        },
+        "hit": {
+          "frames": 3,
+          "type": "once",
+          "fps": 15,
+          "next": "idle"
+        },
+        "out": {
+          "frames": 4,
+          "type": "once",
+          "fps": 10,
+          "next": null
+        }
+      }
+    },
+    "hero": {
+      "reuseOf": "wrestler",
+      "tint": 16738890,
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "type": "loop",
+          "fps": 8,
+          "repeat": -1
+        },
+        "walk": {
+          "frames": 6,
+          "type": "loop",
+          "fps": 12,
+          "repeat": -1
+        },
+        "shove": {
+          "frames": 4,
+          "type": "once",
+          "fps": 14,
+          "next": "idle"
+        },
+        "hit": {
+          "frames": 3,
+          "type": "once",
+          "fps": 15,
+          "next": "idle"
+        },
+        "out": {
+          "frames": 4,
+          "type": "once",
+          "fps": 10,
+          "next": null
+        }
+      }
+    },
+    "ally": {
+      "reuseOf": "wrestler",
+      "tint": 16757145,
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "type": "loop",
+          "fps": 8,
+          "repeat": -1
+        },
+        "walk": {
+          "frames": 6,
+          "type": "loop",
+          "fps": 12,
+          "repeat": -1
+        },
+        "shove": {
+          "frames": 4,
+          "type": "once",
+          "fps": 14,
+          "next": "idle"
+        },
+        "hit": {
+          "frames": 3,
+          "type": "once",
+          "fps": 15,
+          "next": "idle"
+        },
+        "out": {
+          "frames": 4,
+          "type": "once",
+          "fps": 10,
+          "next": null
+        }
+      }
+    },
+    "rival": {
+      "reuseOf": "wrestler",
+      "tint": 5217791,
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "type": "loop",
+          "fps": 8,
+          "repeat": -1
+        },
+        "walk": {
+          "frames": 6,
+          "type": "loop",
+          "fps": 12,
+          "repeat": -1
+        },
+        "shove": {
+          "frames": 4,
+          "type": "once",
+          "fps": 14,
+          "next": "idle"
+        },
+        "hit": {
+          "frames": 3,
+          "type": "once",
+          "fps": 15,
+          "next": "idle"
+        },
+        "out": {
+          "frames": 4,
+          "type": "once",
+          "fps": 10,
+          "next": null
+        }
+      }
+    },
+    "rival2": {
+      "reuseOf": "wrestler",
+      "tint": 10408447,
+      "actions": {
+        "idle": {
+          "frames": 4,
+          "type": "loop",
+          "fps": 8,
+          "repeat": -1
+        },
+        "walk": {
+          "frames": 6,
+          "type": "loop",
+          "fps": 12,
+          "repeat": -1
+        },
+        "shove": {
+          "frames": 4,
+          "type": "once",
+          "fps": 14,
+          "next": "idle"
+        },
+        "hit": {
+          "frames": 3,
+          "type": "once",
+          "fps": 15,
+          "next": "idle"
+        },
+        "out": {
+          "frames": 4,
+          "type": "once",
+          "fps": 10,
+          "next": null
+        }
+      }
+    }
+  },
+  "fx": {
+    "shock": {
+      "frames": 4,
+      "fps": 16,
+      "type": "once"
+    }
+  },
+  "backgrounds": [
+    {
+      "key": "bg_crowd",
+      "file": "assets/images/bg_crowd.jpg",
+      "width": 1280,
+      "height": 720,
+      "alpha": false
+    },
+    {
+      "key": "ring_mat",
+      "file": "assets/images/ring_mat.png",
+      "width": 960,
+      "height": 217,
+      "alpha": true
+    },
+    {
+      "key": "ring_ropes",
+      "file": "assets/images/ring_ropes.png",
+      "width": 1040,
+      "height": 311,
+      "alpha": true
+    }
+  ],
+  "transitions": {
+    "idle": [
+      "walk",
+      "shove",
+      "hit",
+      "out"
+    ],
+    "walk": [
+      "idle",
+      "shove",
+      "hit",
+      "out"
+    ],
+    "shove": [
+      "idle",
+      "hit",
+      "out"
+    ],
+    "hit": [
+      "idle",
+      "walk",
+      "shove",
+      "out"
+    ],
+    "out": []
+  }
+}
